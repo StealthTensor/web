@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Secrets / credentials
+src/main/resources/serviceAccountKey.json
+*.env
+.env*
